@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Política de Privacidade — PortalSync</title>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <main>
+    <div class="card">
+      <header>
+        <h1>Política de Privacidade — PortalSync</h1>
+        <a href="../">English</a>
+      </header>
+      <p><strong>Data de entrada em vigor:</strong> 18 de dezembro de 2026 &nbsp;|&nbsp; <strong>Editor:</strong> ART Apps</p>
+      <p><strong>PortalSync – Tabelas Web para Excel e Sheets</strong> é uma extensão para Microsoft Edge e Mozilla Firefox que extrai tabelas HTML e ARIA paginadas de portais web abertos por si e permite fazer download em CSV, Excel (.xlsx), JSON ou copiar para Google Sheets.</p>
+
+      <h2>1. Processamento 100% Local</h2>
+      <p>Toda a deteção de tabelas, captura de várias páginas, remoção automática de duplicados, auditoria de contagem de linhas e criação de ficheiros CSV/Excel (.xlsx)/JSON decorre <strong>100% localmente no seu browser</strong>. A extensão só lê o separador ativo quando clica em Capturar (<code>activeTab</code> + <code>scripting</code>). Não existem servidores externos nem envio ou venda de dados.</p>
+
+      <h2>2. Dados Guardados Localmente</h2>
+      <p>A última tabela capturada, a contagem diária gratuita de linhas e eventuais receitas de portal guardadas ficam apenas no armazenamento local do browser (<code>chrome.storage.local</code>). Pode limpar todos os dados locais a qualquer momento em Exportar e Definições.</p>
+
+      <h2>3. Subscrição Pro Opcional ($4,99/mês ou $39/ano)</h2>
+      <p>O plano gratuito inclui até 300 linhas/dia (com várias páginas incluídas), auditoria de linhas, download CSV e cópia em 1 clique para Google Sheets. A subscrição <strong>PortalSync Pro ($4,99/mês ou $39/ano)</strong> é processada pela <strong>ExtensionPay</strong> e pela <strong>Stripe</strong>. A extensão apenas verifica se a licença está ativa e nunca recebe nem guarda dados de cartão.</p>
+
+      <h2>4. Suporte e Formulário de Contacto</h2>
+      <p>Se escolher enviar-nos uma mensagem através do formulário opcional abaixo (ou nas Definições da extensão), o assunto, mensagem e endereço opcional de resposta são usados apenas para responder ao seu pedido.</p>
+    </div>
+
+    <div class="card">
+      <h2 style="margin-top:0">Contactar Suporte</h2>
+      <p>Tem alguma dúvida sobre o PortalSync ou a sua subscrição Pro? Envie-nos uma mensagem abaixo.</p>
+      <form id="contact-form">
+        <input id="f-subject" type="text" placeholder="Assunto" required>
+        <textarea id="f-message" rows="4" placeholder="Como podemos ajudar?" required></textarea>
+        <input id="f-reply" type="email" placeholder="O seu email (opcional, se quiser resposta)">
+        <input id="f-website" type="text" tabindex="-1" autocomplete="off" style="display:none">
+        <button id="form-submit" type="submit">Enviar mensagem</button>
+        <span id="form-status" style="margin-left:12px;font-weight:600"></span>
+      </form>
+    </div>
+  </main>
+  <script src="../site-config.js"></script>
+  <script src="../form.js"></script>
+</body>
+</html>
