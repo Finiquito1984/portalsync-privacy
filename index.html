@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Privacy Policy — PortalSync</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <div class="card">
+      <header>
+        <h1>Privacy Policy — PortalSync</h1>
+        <a href="pt/">Português (PT)</a>
+      </header>
+      <p><strong>Effective date:</strong> 18 December 2026 &nbsp;|&nbsp; <strong>Publisher:</strong> ART Apps</p>
+      <p><strong>PortalSync – Web Tables to Excel &amp; Sheets</strong> is a browser extension for Microsoft Edge and Mozilla Firefox that extracts paginated HTML and ARIA tables from web portals you open and exports them to CSV, Excel (.xlsx), JSON, or Google Sheets.</p>
+
+      <h2>1. 100% Local Processing</h2>
+      <p>All table detection, multi-page capture, cross-page deduplication, row-count verification, and CSV/Excel (.xlsx)/JSON file generation happen <strong>100% locally inside your browser</strong>. PortalSync operates on the active tab only when you click Capture (<code>activeTab</code> + <code>scripting</code>). PortalSync does not run a backend server and never uploads, transmits, sells, or shares your portal tables or business data.</p>
+
+      <h2>2. Data Stored Locally</h2>
+      <p>Your most recent captured table, daily free-tier row count, and optional saved portal recipes are stored solely in your browser's local storage (<code>chrome.storage.local</code>). You can delete all stored local data at any time from Export &amp; Settings in the Workspace.</p>
+
+      <h2>3. Optional Pro Subscription ($4.99/month or $39/year)</h2>
+      <p>The Free plan includes up to 300 captured rows per day (with multi-page capture included), row-count audit, CSV export, and 1-click Copy for Google Sheets. Upgrading to <strong>PortalSync Pro ($4.99/month or $39/year)</strong> is processed by <strong>ExtensionPay</strong> and <strong>Stripe</strong>. PortalSync only checks whether your license is active and never receives or stores your payment card details.</p>
+
+      <h2>4. Support &amp; Contact Form</h2>
+      <p>If you choose to contact us using the optional message form below (or inside the extension Workspace), your subject, message, and optional reply address are delivered solely to answer your request.</p>
+    </div>
+
+    <div class="card">
+      <h2 style="margin-top:0">Contact Support</h2>
+      <p>Have a question about PortalSync or your Pro subscription? Send us a message below.</p>
+      <form id="contact-form">
+        <input id="f-subject" type="text" placeholder="Subject" required>
+        <textarea id="f-message" rows="4" placeholder="How can we help?" required></textarea>
+        <input id="f-reply" type="email" placeholder="Your email (optional, if you want a reply)">
+        <input id="f-website" type="text" tabindex="-1" autocomplete="off" style="display:none">
+        <button id="form-submit" type="submit">Send message</button>
+        <span id="form-status" style="margin-left:12px;font-weight:600"></span>
+      </form>
+    </div>
+  </main>
+  <script src="site-config.js"></script>
+  <script src="form.js"></script>
+</body>
+</html>
